@@ -4216,6 +4216,226 @@ body > .appFooter::before {margin-bottom:8px!important;}
  .subject.subjectV3 .subjectV3Status,
  .subject.subjectV3 .subjectV3Total{animation:none!important;transition:none!important}
 }
+</style><style id="config-illustration-v1">
+.configGrid .configIllustratedCard{min-width:0;overflow:hidden;padding:0!important;display:flex;flex-direction:column;background:linear-gradient(155deg,var(--config-primary),var(--config-dark))!important;border:1px solid rgba(255,255,255,.35)!important;color:#fff;box-shadow:0 8px 22px rgba(15,23,42,.14)}
+.configIllustratedCard .configClassHero{position:relative;aspect-ratio:5/3;overflow:hidden;background:linear-gradient(135deg,var(--config-primary),var(--config-dark));display:flex;align-items:end;padding:16px}
+.configIllustratedCard .configClassHero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.configIllustratedCard .configClassHero:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,var(--config-dark))}
+.configIllustratedCard .configClassHero strong{position:relative;z-index:1;color:white;font-size:1.45rem;text-shadow:0 2px 6px #0008}
+.configIllustratedCard>.status,.configIllustratedCard>.jsonSourceTabs,.configIllustratedCard>.jsonSourcePane,.configIllustratedCard>.jsonMessage,.configIllustratedCard>.actions{margin-left:14px!important;margin-right:14px!important}
+.configIllustratedCard>.status{color:#fff!important;margin-top:12px!important;margin-bottom:12px!important;font-weight:600}
+.configIllustratedCard .jsonSourceTabs,.configIllustratedCard .smartBankSync{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.36)!important;backdrop-filter:blur(10px);border-radius:13px;padding:7px}
+.configIllustratedCard .jsonSourceTabs button{color:#fff!important;min-width:0}
+.configIllustratedCard .jsonSourceTabs button.active{color:var(--config-dark)!important;background:#fff!important}
+.configIllustratedCard .smartBankSync{color:#fff!important}
+.configIllustratedCard .smartBankSync small,.configIllustratedCard .smartBankSync span{color:#fff!important}
+.configIllustratedCard .actions{margin-top:auto!important;padding-top:16px;padding-bottom:14px;gap:10px}
+.configIllustratedCard .actions button{flex:1;min-width:0}
+.configIllustratedCard .jsonSourcePane{margin-top:12px!important}
+.configIllustratedCard .jsonSourcePane[hidden]{display:none!important}
+.configIllustratedCard .jsonMessage{color:#fff}
+@media(max-width:480px){.configIllustratedCard .configClassHero strong{font-size:1.25rem}.configIllustratedCard .actions{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.configIllustratedCard{animation:none!important}}
+</style><style id="config-card-polish-v2">
+.configIllustratedCard .configClassHero{padding:0!important;aspect-ratio:5/3}
+.configIllustratedCard .configClassMeta{padding:12px 15px 10px;display:flex;flex-direction:column;gap:3px;background:linear-gradient(180deg,var(--config-primary),var(--config-dark));min-width:0}
+.configIllustratedCard .configClassMeta strong{font-size:clamp(19px,2vw,23px);line-height:1.15;color:white}
+.configIllustratedCard .configClassMeta .status{margin:0!important;font-size:clamp(12px,1.1vw,14px)!important;line-height:1.35;overflow-wrap:anywhere;color:white!important}
+.configIllustratedCard>.jsonSourceTabs{width:auto!important;min-width:0;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:8px!important;margin-bottom:0!important;padding:5px!important;box-sizing:border-box}
+.configIllustratedCard .jsonSourceTabs button{min-width:0!important;width:100%!important;max-width:100%;padding:9px 3px!important;display:flex!important;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-size:clamp(10px,1vw,13px)!important;line-height:1.15}
+.configIllustratedCard .jsonSourceTabs button i{font-size:clamp(12px,1.2vw,16px);line-height:1;flex-shrink:0}
+.configIllustratedCard>.jsonSourcePane{margin-top:10px!important}
+.configIllustratedCard .smartBankSync{padding:9px!important;display:flex;flex-direction:column;gap:5px!important}
+.configIllustratedCard .smartBankSync [data-sync-status]{margin:0!important;line-height:1.25!important;font-size:13px!important}
+.configIllustratedCard .smartBankSync button{min-height:43px!important;padding:9px 6px!important;font-size:clamp(12px,1.1vw,14px)!important;line-height:1.25!important}
+.configIllustratedCard .smartBankSync small{margin:0!important;font-size:11px!important;line-height:1.35!important}
+.configIllustratedCard>.actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important;margin-top:auto!important;padding-top:16px!important}
+.configIllustratedCard>.actions button{width:100%!important;min-width:0!important;min-height:45px!important;height:45px!important;display:inline-flex!important;align-items:center;justify-content:center;gap:8px!important;padding:8px 5px!important;line-height:1!important;font-size:clamp(12px,1.1vw,15px)!important;font-weight:650;white-space:nowrap}
+.configIllustratedCard>.actions button i{font-size:17px!important;line-height:1!important;flex-shrink:0}
+.configIllustratedCard>.actions [data-delete]{color:#be123c!important;background:#fff1f2!important}
+.configIllustratedCard>.actions [data-delete] i{color:#dc2626!important}
+@media(max-width:380px){.configIllustratedCard .jsonSourceTabs button{font-size:11px!important;gap:3px}.configIllustratedCard>.actions button{font-size:13px!important}}
+</style><style id="config-card-glass-tabs-v3">
+/* Unified, theme-aware panels and proportional spacing. */
+.configGrid .configIllustratedCard{box-sizing:border-box!important;min-width:0!important}
+.configIllustratedCard .configClassHero{isolation:isolate}
+.configIllustratedCard .configClassHero:after{z-index:1;inset:35% 0 0!important;background:linear-gradient(180deg,transparent 0%,color-mix(in srgb,var(--config-primary),transparent 38%) 52%,var(--config-dark) 100%)!important;pointer-events:none}
+.configIllustratedCard .configClassMeta{padding-top:8px!important;padding-bottom:9px!important}
+.configIllustratedCard>.jsonSourceTabs{margin-top:7px!important;margin-bottom:0!important}
+.configIllustratedCard>.jsonSourcePane{box-sizing:border-box!important;min-width:0!important;width:auto!important;max-width:none!important;margin-top:.5px!important;overflow:visible!important}
+.configIllustratedCard>.jsonSourcePane[hidden]{display:none!important}
+.configIllustratedCard .smartBankSync,.configIllustratedCard .jsonFilePicker,.configIllustratedCard>.jsonSourcePane[data-pane="url"]{box-sizing:border-box!important;width:100%!important;max-width:100%!important;min-width:0!important;background:linear-gradient(140deg,rgba(255,255,255,.22),rgba(255,255,255,.08))!important;border:1px solid rgba(255,255,255,.38)!important;border-radius:13px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 0 13px color-mix(in srgb,var(--config-primary) 28%,transparent)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;color:white!important}
+.configIllustratedCard .smartBankSync{padding:10px!important;gap:5px!important}
+.configIllustratedCard .smartBankSync [data-sync-status]{display:block!important;color:white!important;margin:0!important;white-space:normal!important;overflow-wrap:anywhere!important}
+.configIllustratedCard .smartBankSync button,.configIllustratedCard .jsonChooseButton,.configIllustratedCard .jsonLoadBtn{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;width:100%!important;max-width:100%!important;min-width:0!important;min-height:44px!important;height:auto!important;margin:0!important;padding:10px 8px!important;border:0!important;border-radius:11px!important;background:linear-gradient(180deg,#fff,#eaf1ff)!important;color:#1d4ed8!important;font-weight:750!important;font-size:clamp(12px,1.15vw,15px)!important;line-height:1.25!important;text-align:center!important;box-shadow:0 3px 9px rgba(0,0,0,.10)!important;cursor:pointer}
+.configIllustratedCard .smartBankSync button i,.configIllustratedCard .jsonChooseButton i,.configIllustratedCard .jsonLoadBtn i{font-size:17px!important;line-height:1!important}
+.configIllustratedCard .smartBankSync small{color:white!important;overflow-wrap:anywhere!important}
+.configIllustratedCard .jsonFilePicker{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px!important;padding:11px!important;font-size:14px!important;font-weight:650!important}
+.configIllustratedCard .jsonPickerTitle{display:flex!important;align-items:center!important;gap:9px!important;color:white!important;font-size:15px!important;line-height:1.3!important}
+.configIllustratedCard .jsonPickerTitle i{font-size:20px!important;color:white!important}
+.configIllustratedCard .jsonChosenName{color:white!important;font-size:12px!important;line-height:1.35!important;overflow-wrap:anywhere!important}
+.configIllustratedCard .jsonFileInput{max-width:100%!important}
+.configIllustratedCard>.jsonSourcePane[data-pane="url"]{padding:11px!important;display:flex!important;flex-direction:column!important;gap:9px!important}
+.configIllustratedCard .jsonUrlInput{box-sizing:border-box!important;display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:11px!important;border-radius:10px!important;overflow:hidden!important;font-size:13px!important}
+.configIllustratedCard .urlHint{color:white!important;font-size:11px!important;line-height:1.4!important;white-space:normal!important;overflow-wrap:anywhere!important;margin:0!important;max-width:100%!important}
+.configIllustratedCard>.actions{padding-top:12px!important;padding-bottom:14px!important;gap:8px!important}
+.configIllustratedCard>.actions button{height:45px!important;min-height:45px!important}
+@media(max-width:420px){.configIllustratedCard .jsonFilePicker,.configIllustratedCard>.jsonSourcePane[data-pane="url"]{padding:9px!important}}
+</style><style id="config-tabs-visibility-fix">
+.configIllustratedCard>.jsonSourcePane[hidden],.configIllustratedCard>.jsonSourcePane[data-pane="url"][hidden],.configIllustratedCard>.jsonSourcePane[data-pane="file"][hidden]{display:none!important}
+.configIllustratedCard>.jsonSourcePane[data-pane="url"]{box-sizing:border-box!important;min-width:0!important;max-width:calc(100% - 28px)!important;width:calc(100% - 28px)!important;margin-left:14px!important;margin-right:14px!important;overflow:hidden!important}
+.configIllustratedCard>.jsonSourcePane[data-pane="url"]>*{box-sizing:border-box!important;min-width:0!important;max-width:100%!important;width:100%!important}
+.configIllustratedCard>.jsonSourcePane[data-pane="url"] .urlHint{white-space:normal!important;overflow-wrap:anywhere!important}
+.configIllustratedCard>.actions{margin-top:0.5px!important;padding-top:0!important}
+.configIllustratedCard>.jsonMessage:empty{display:none!important}
+</style><style id="config-tabs-icons-typography-v4">
+.configIllustratedCard .jsonSourceTabs>button{font-size:clamp(12px,1.05vw,14px)!important;font-weight:650!important;gap:6px!important;padding:10px 2px!important;min-width:0!important;color:#fff!important}
+.configIllustratedCard .jsonSourceTabs>button i,.configIllustratedCard .jsonSourceTabs>button .bi{font-size:clamp(15px,1.3vw,18px)!important;color:inherit!important;line-height:1!important}
+.configIllustratedCard .jsonSourceTabs>button.active,.configIllustratedCard .jsonSourceTabs>button[aria-selected="true"]{color:#1D4ED8!important;background:#fff!important}
+.configIllustratedCard .jsonSourceTabs>button:not(.active):not([aria-selected="true"]){color:#fff!important}
+.configIllustratedCard .jsonChooseButton i,.configIllustratedCard .jsonLoadBtn i,.configIllustratedCard .jsonFilePicker .jsonChooseButton .bi{color:#1D4ED8!important}
+.configIllustratedCard .jsonChosenName{color:#fff!important;text-align:left!important;font-weight:400!important;align-self:stretch!important;margin-left:0!important}
+.configIllustratedCard .smartBankSync [data-sync-status] .bi,.configIllustratedCard .smartBankSync [data-sync-status] i{color:#fff!important}
+@media(max-width:380px){.configIllustratedCard .jsonSourceTabs>button{font-size:12px!important;gap:4px!important}.configIllustratedCard .jsonSourceTabs>button i{font-size:15px!important}}
+</style><style id="config-sync-icon-white-v4">
+.configIllustratedCard .smartBankSync [data-sync-status]{color:#fff!important}
+.configIllustratedCard .smartBankSync [data-sync-status]::first-letter{color:#fff!important}
+</style><style id="config-export-gap-quarter-pixel">.configIllustratedCard>.actions{margin-top:0.25px!important;padding-top:0!important}</style><style id="config-tabs-to-panel-gap-025">
+.configIllustratedCard>.jsonSourceTabs{margin-bottom:0!important}
+.configIllustratedCard>.jsonSourcePane:not([hidden]){margin-top:0.25px!important}
+.configIllustratedCard>.jsonSourcePane[hidden]{display:none!important}
+</style><style id="config-default-pane-gap-override">
+/* Override older .configCard .jsonDefaultPane margin-top:10px!important */
+.configGrid .configCard.configIllustratedCard>.jsonSourcePane.jsonDefaultPane:not([hidden]){margin-top:0.25px!important;margin-bottom:0!important}
+.configGrid .configCard.configIllustratedCard>.jsonSourceTabs{margin-bottom:0!important}
+</style><style id="config-meta-merged-background">
+.configGrid .configIllustratedCard .configClassMeta{background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:10px 15px 5px!important;margin:0!important;gap:2px!important}
+.configGrid .configIllustratedCard .configClassMeta strong,.configGrid .configIllustratedCard .configClassMeta .status{color:#fff!important}
+.configGrid .configIllustratedCard>.jsonSourceTabs{margin-top:5px!important}
+</style><style id="config-card-compact-blue-mark-gap">
+.configGrid .configCard.configIllustratedCard{height:auto!important;min-height:0!important;justify-content:flex-start!important}
+.configGrid .configCard.configIllustratedCard .configClassMeta{padding-bottom:0!important;margin-bottom:0!important}
+.configGrid .configCard.configIllustratedCard>.jsonSourceTabs{margin-top:0.5px!important}
+.configGrid .configCard.configIllustratedCard>.actions{margin-top:0.25px!important;padding-top:0!important}
+</style><style id="config-image-integrated-v143">
+/* One continuous class card surface: no independent image frame or meta strip. */
+.configIllustratedCard .configClassHero{
+  background:transparent!important;
+  border:0!important;border-radius:0!important;
+  box-shadow:none!important;outline:none!important;
+  padding:8px 10px 0!important;
+  aspect-ratio:5/3!important;
+  overflow:hidden!important;
+  isolation:auto!important;
+}
+.configIllustratedCard .configClassHero::before,
+.configIllustratedCard .configClassHero::after{
+  content:none!important;display:none!important;
+}
+.configIllustratedCard .configClassHero img{
+  position:absolute!important;
+  inset:0!important;width:100%!important;height:100%!important;
+  padding:8px 10px 0!important;box-sizing:border-box!important;
+  object-fit:contain!important;object-position:center bottom!important;
+  background:transparent!important;border:0!important;
+  box-shadow:none!important;border-radius:0!important;
+}
+.configIllustratedCard .configClassMeta{
+  background:transparent!important;
+  border:0!important;border-radius:0!important;
+  box-shadow:none!important;
+  padding-top:4px!important;
+}
+.configIllustratedCard .configClassMeta::before,
+.configIllustratedCard .configClassMeta::after{display:none!important;content:none!important}
+</style>
+<style id="config-image-no-gap-v143">
+/* Make the class illustration flush with every edge of its hero area. */
+.configGrid .configIllustratedCard .configClassHero{padding:0!important;margin:0!important;width:100%!important;max-width:100%!important;aspect-ratio:5/3!important;overflow:hidden!important;border:0!important;border-radius:0!important;box-sizing:border-box!important}
+.configGrid .configIllustratedCard .configClassHero img{inset:0!important;padding:0!important;margin:0!important;width:100%!important;height:100%!important;max-width:100%!important;object-fit:cover!important;object-position:center!important;box-sizing:border-box!important;border:0!important;border-radius:0!important}
+.configGrid .configIllustratedCard .configClassHero::before,.configGrid .configIllustratedCard .configClassHero::after{display:none!important;content:none!important}
+</style><style id="config-image-subject-gradient-v143">
+/* Blend illustration into the same class gradient used by the card body. */
+.configGrid .configIllustratedCard{background:linear-gradient(180deg,var(--config-primary) 0%,var(--config-dark) 100%)!important;isolation:isolate}
+.configGrid .configIllustratedCard .configClassHero{position:relative!important;isolation:isolate!important;overflow:hidden!important;background:linear-gradient(150deg,var(--config-primary),var(--config-dark))!important;border:0!important;padding:0!important;margin:0!important}
+.configGrid .configIllustratedCard .configClassHero img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;padding:0!important;margin:0!important;border:0!important;z-index:0!important}
+.configGrid .configIllustratedCard .configClassHero::after{content:""!important;display:block!important;position:absolute!important;inset:32% 0 0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,transparent 0%,color-mix(in srgb,var(--config-primary) 45%,transparent) 50%,var(--config-primary) 100%)!important}
+.configGrid .configIllustratedCard .configClassMeta{position:relative!important;background:transparent!important;border:0!important;box-shadow:none!important;padding-top:4px!important}
+</style><style id="config-subject-card-gradient-v2">
+/* Immersive subject-card-style blend, with class metadata overlapping the image fade. */
+#app .configGrid .configCard.configIllustratedCard{
+  position:relative!important;
+  isolation:isolate!important;
+  background:linear-gradient(180deg,var(--config-primary) 0%,var(--config-primary) 43%,var(--config-dark) 100%)!important;
+  overflow:hidden!important;
+}
+#app .configGrid .configCard.configIllustratedCard>.configClassHero{
+  position:relative!important;
+  aspect-ratio:5/3!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:0!important;
+  isolation:isolate!important;
+  background:var(--config-primary)!important;
+}
+#app .configGrid .configCard.configIllustratedCard>.configClassHero>img{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  padding:0!important;
+  margin:0!important;
+  object-fit:cover!important;
+  object-position:center!important;
+  border:0!important;
+  border-radius:0!important;
+  z-index:0!important;
+}
+#app .configGrid .configCard.configIllustratedCard>.configClassHero::before{content:none!important;display:none!important}
+#app .configGrid .configCard.configIllustratedCard>.configClassHero::after{
+  content:""!important;
+  display:block!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:1!important;
+  pointer-events:none!important;
+  background:linear-gradient(180deg,
+    transparent 0%,
+    transparent 27%,
+    color-mix(in srgb,var(--config-primary) 12%,transparent) 41%,
+    color-mix(in srgb,var(--config-primary) 46%,transparent) 61%,
+    color-mix(in srgb,var(--config-primary) 83%,transparent) 82%,
+    var(--config-primary) 100%)!important;
+}
+#app .configGrid .configCard.configIllustratedCard>.configClassMeta{
+  position:relative!important;
+  z-index:2!important;
+  margin:-44px 0 0!important;
+  padding:0 15px 5px!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  gap:4px!important;
+}
+#app .configGrid .configCard.configIllustratedCard>.configClassMeta>strong{
+  font-size:clamp(20px,1.9vw,24px)!important;
+  line-height:1.15!important;
+  color:white!important;
+  text-shadow:0 2px 7px rgba(0,0,0,.35)!important;
+}
+#app .configGrid .configCard.configIllustratedCard>.configClassMeta>.status{
+  color:white!important;
+  min-height:0!important;
+  line-height:1.4!important;
+  text-shadow:0 1px 4px rgba(0,0,0,.24)!important;
+}
+#app .configGrid .configCard.configIllustratedCard>.jsonSourceTabs{margin-top:7px!important}
+@media(max-width:420px){
+  #app .configGrid .configCard.configIllustratedCard>.configClassMeta{margin-top:-39px!important;padding-inline:12px!important}
+}
 </style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
@@ -4302,7 +4522,10 @@ function subjectCards(k){const subs=subjects(k);if(!subs.length)return'<div clas
  <button type="button" class="subjectLearningAction subjectV3Action ${status.kind}" data-learn-index="${i}" data-learn-grade="${k}">${status.kind==='finished'?'Ulangi':status.kind==='active'?'Lanjut Belajar':'Mulai Belajar'}</button>
  </div></div>`;
  }).join('')}
-let activeConfigLevel='SD';function renderConfig(){stopProfileCamera();$('app').innerHTML=`<header class="quizBrandHeader configBrandHeader rounded-3xl shadow-lg bg-white p-5 shadow-md bg-gradient-to-r from-blue-600 to-violet-600 text-white" aria-label="Header Konfigurasi Bank Soal"><div class="quizBrandInner flex flex-wrap items-center justify-between gap-4"><img class="appBrandLogo" src="https://putuananta2005.github.io/petualangan_pintar/assets/img/logo.png" alt="Petualangan Pintar" width="360" height="100"></div><button type="button" id="back" class="quizHomeButton rounded-xl transition-all duration-200 hover:shadow-md border border-blue-200 px-4 py-3 font-semibold transition-colors hover:bg-blue-50 inline-flex items-center justify-center bg-white text-blue-700">🏠 Beranda</button></header><section class="configShell rounded-3xl shadow-lg"><div class="configIntro"><div><h2>📚 Kelola Bank Soal per Jenjang</h2><p>Unggah file JSON untuk masing-masing kelas. Pilih jenjang untuk membuka daftar kelas.</p></div><div class="configSummary"><span>🏫 3 Jenjang</span><span>📖 12 Kelas</span><span>✅ ${keys.filter(k=>!!db[k]).length} Terkonfigurasi</span></div></div>${[['SD','Sekolah Dasar',6,'🎒'],['SMP','Sekolah Menengah Pertama',3,'📘'],['SMA','Sekolah Menengah Atas',3,'🎓']].map(([level,title,max,icon])=>{const opened=activeConfigLevel===level;const configured=keys.filter(k=>k.startsWith(level+' ')&&db[k]).length;return `<section class="levelAccordion rounded-2xl shadow-sm"><button type="button" class="levelAccordionHead ${opened?'active':''}" data-config-level="${level}" aria-expanded="${opened}" aria-controls="config-${level}"><span><span class="levelName">${icon} ${level}</span><span class="levelSub">${title} • ${max} kelas</span></span><span class="levelStatus">${configured}/${max} kelas siap ${opened?'⌄':'›'}</span></button><div class="levelAccordionBody" id="config-${level}" ${opened?'':'hidden'}><div class="configGrid grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">${keys.map((k,i)=>({k,i})).filter(({k})=>k.startsWith(level+' ')).map(({k,i})=>{const b=db[k],count=b?.questions?.length||0;return `<section class="configCard ${b?'configured-json':''} rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><strong>📁 Kelas ${k.split(' ')[1]}</strong><div class="status" id="status${i}">${b?`✅ ${esc(b.filename||'Bank soal tersedia')} • ${count} soal`:'○ Belum ada file JSON'}</div><div class="jsonSourceTabs" role="group" aria-label="Sumber JSON ${k}"><button type="button" class="active" data-json-tab="default" data-class-index="${i}" aria-pressed="true">🏠 Default</button><button type="button" data-json-tab="file" data-class-index="${i}" aria-pressed="false">📤 Upload</button><button type="button" data-json-tab="url" data-class-index="${i}" aria-pressed="false">🔗 URL</button></div><div class="jsonSourcePane jsonDefaultPane" data-pane="default" data-class-index="${i}"><div class="smartBankSync"><span data-sync-status="${i}" role="status" aria-live="polite">${esc(bankStatusText(k))}</span><button type="button" data-sync-bank="${i}" class="w-full light rounded-xl transition-colors duration-200 hover:bg-blue-100 bg-blue-50 px-4 py-3 font-semibold text-blue-700">🔄 Refresh Bank Soal</button><small>${b?.syncedAt?'Terakhir diperbarui: '+esc(new Date(b.syncedAt).toLocaleString('id-ID')):'Sumber default: GitHub Pages'}</small></div></div><div class="jsonSourcePane" data-pane="file" data-class-index="${i}" hidden><label class="jsonFilePicker">📤 Upload JSON<input class="jsonFileInput" type="file" accept=".json,application/json" data-upload="${i}" aria-label="Upload JSON ${k}"><span class="jsonChooseButton">📁 Pilih File JSON</span><span class="jsonChosenName" data-file-name="${i}">Belum ada file dipilih</span></label></div><div class="jsonSourcePane" data-pane="url" data-class-index="${i}" hidden><input class="jsonUrlInput" type="url" data-json-url="${i}" placeholder="https://contoh.com/soal.json" aria-label="URL JSON ${k}" value="${esc(b?.sourceUrl||defaultBankURL(k))}"><button type="button" class="jsonLoadBtn" data-load-url="${i}">🔗 Muat JSON dari URL</button><p class="urlHint">Gunakan tautan langsung ke JSON publik yang mengizinkan akses CORS.</p></div><div class="jsonMessage" data-json-message="${i}" role="status" aria-live="polite"></div><div class="actions flex flex-wrap items-center gap-3"><button class="light rounded-xl transition-colors duration-200 hover:bg-blue-100 bg-blue-50 px-4 py-3 font-semibold text-blue-700" data-export="${i}" ${!b?'disabled':''}>⬇ Ekspor</button><button style="background:#fff0f3;color:#c84e72" data-delete="${i}" ${!b?'disabled':''}>🗑 Hapus</button></div></section>`}).join('')}</div></div></section>`}).join('')}</section>`;$('back').onclick=renderHome;document.querySelectorAll('[data-config-level]').forEach(btn=>btn.onclick=()=>{const level=btn.dataset.configLevel,body=$('config-'+level),isOpening=body.hidden;const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;document.querySelectorAll('[data-config-level]').forEach(other=>{if(other===btn)return;const panel=$('config-'+other.dataset.configLevel);panel.getAnimations?.().forEach(a=>a.cancel());panel.hidden=true;other.classList.remove('active');other.setAttribute('aria-expanded','false');const badge=other.querySelector('.levelStatus');if(badge)badge.textContent=badge.textContent.replace('⌄','›')});body.getAnimations?.().forEach(a=>a.cancel());activeConfigLevel=isOpening?level:'';btn.classList.toggle('active',isOpening);btn.setAttribute('aria-expanded',String(isOpening));const status=btn.querySelector('.levelStatus');if(status)status.textContent=status.textContent.replace(isOpening?'›':'⌄',isOpening?'⌄':'›');if(reduced||!body.animate){body.hidden=!isOpening;if(isOpening)btn.scrollIntoView({behavior:'auto',block:'start'});return}if(isOpening){body.hidden=false;const height=body.scrollHeight;body.animate([{height:'0px',opacity:0,transform:'translateY(-8px)'},{height:height+'px',opacity:1,transform:'translateY(0)'}],{duration:360,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=()=>{if(!body.hidden)body.style.height='';};setTimeout(()=>btn.scrollIntoView({behavior:'smooth',block:'start'}),100)}else{const height=body.getBoundingClientRect().height;body.animate([{height:height+'px',opacity:1},{height:'0px',opacity:0}],{duration:250,easing:'ease-in-out'}).onfinish=()=>{body.hidden=true;body.style.height=''}}});function validateBankJSON(raw){if(!raw||typeof raw!=='object'||!Array.isArray(raw.subjects)||!Array.isArray(raw.questions)||!raw.subjects.length||!raw.questions.length)throw Error('JSON harus memiliki subjects dan questions yang tidak kosong');if(raw.questions.some(q=>!q||typeof q.question!=='string'||!q.question.trim()))throw Error('Setiap soal wajib memiliki question');return raw}
+const CLASS_IMAGE_BASE="https://putuananta2005.github.io/petualangan_pintar/assets/img/configSubject/";
+const CLASS_THEME_MAPPING={"SD": {1: {"primary": "#DC2626", "dark": "#7F1D1D", "image": "sd-kelas-1.webp"}, 2: {"primary": "#C62828", "dark": "#6B1525", "image": "sd-kelas-2.webp"}, 3: {"primary": "#BE123C", "dark": "#701A35", "image": "sd-kelas-3.webp"}, 4: {"primary": "#B91C1C", "dark": "#57151C", "image": "sd-kelas-4.webp"}, 5: {"primary": "#9F1239", "dark": "#500724", "image": "sd-kelas-5.webp"}, 6: {"primary": "#991B1B", "dark": "#450A0A", "image": "sd-kelas-6.webp"}}, "SMP": {1: {"primary": "#2563EB", "dark": "#1E3A8A", "image": "smp-kelas-1.webp"}, 2: {"primary": "#0284C7", "dark": "#0C4A6E", "image": "smp-kelas-2.webp"}, 3: {"primary": "#1D4ED8", "dark": "#172554", "image": "smp-kelas-3.webp"}}, "SMA": {1: {"primary": "#D97706", "dark": "#78350F", "image": "sma-kelas-1.webp"}, 2: {"primary": "#CA8A04", "dark": "#713F12", "image": "sma-kelas-2.webp"}, 3: {"primary": "#B45309", "dark": "#451A03", "image": "sma-kelas-3.webp"}}};
+function getConfigClassTheme(level,grade){return CLASS_THEME_MAPPING[level]?.[Number(grade)]||null;}
+let activeConfigLevel='SD';function renderConfig(){stopProfileCamera();$('app').innerHTML=`<header class="quizBrandHeader configBrandHeader rounded-3xl shadow-lg bg-white p-5 shadow-md bg-gradient-to-r from-blue-600 to-violet-600 text-white" aria-label="Header Konfigurasi Bank Soal"><div class="quizBrandInner flex flex-wrap items-center justify-between gap-4"><img class="appBrandLogo" src="https://putuananta2005.github.io/petualangan_pintar/assets/img/logo.png" alt="Petualangan Pintar" width="360" height="100"></div><button type="button" id="back" class="quizHomeButton rounded-xl transition-all duration-200 hover:shadow-md border border-blue-200 px-4 py-3 font-semibold transition-colors hover:bg-blue-50 inline-flex items-center justify-center bg-white text-blue-700">🏠 Beranda</button></header><section class="configShell rounded-3xl shadow-lg"><div class="configIntro"><div><h2>📚 Kelola Bank Soal per Jenjang</h2><p>Unggah file JSON untuk masing-masing kelas. Pilih jenjang untuk membuka daftar kelas.</p></div><div class="configSummary"><span>🏫 3 Jenjang</span><span>📖 12 Kelas</span><span>✅ ${keys.filter(k=>!!db[k]).length} Terkonfigurasi</span></div></div>${[['SD','Sekolah Dasar',6,'🎒'],['SMP','Sekolah Menengah Pertama',3,'📘'],['SMA','Sekolah Menengah Atas',3,'🎓']].map(([level,title,max,icon])=>{const opened=activeConfigLevel===level;const configured=keys.filter(k=>k.startsWith(level+' ')&&db[k]).length;return `<section class="levelAccordion rounded-2xl shadow-sm"><button type="button" class="levelAccordionHead ${opened?'active':''}" data-config-level="${level}" aria-expanded="${opened}" aria-controls="config-${level}"><span><span class="levelName">${icon} ${level}</span><span class="levelSub">${title} • ${max} kelas</span></span><span class="levelStatus">${configured}/${max} kelas siap ${opened?'⌄':'›'}</span></button><div class="levelAccordionBody" id="config-${level}" ${opened?'':'hidden'}><div class="configGrid grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">${keys.map((k,i)=>({k,i})).filter(({k})=>k.startsWith(level+' ')).map(({k,i})=>{const b=db[k],count=b?.questions?.length||0,grade=Number(k.split(' ')[1]),theme=getConfigClassTheme(level,grade),img=CLASS_IMAGE_BASE+theme.image;return `<section class="configCard configIllustratedCard ${b?'configured-json':''} rounded-2xl border border-slate-200 bg-white p-4 shadow-sm" style="--config-primary:${theme.primary};--config-dark:${theme.dark}"><div class="configClassHero"><img src="${img}" alt="Ilustrasi ${level} Kelas ${grade}" width="500" height="300" loading="lazy" onerror="this.style.display='none'"></div><div class="configClassMeta"><strong>Kelas ${grade}</strong><div class="status" id="status${i}">${b?`✅ ${esc(b.filename||'Bank soal tersedia')} • ${count} soal`:'○ Belum ada file JSON'}</div></div><div class="jsonSourceTabs" role="group" aria-label="Sumber JSON ${k}"><button type="button" class="active" data-json-tab="default" data-class-index="${i}" aria-pressed="true"><i class="bi bi-house-door-fill" aria-hidden="true"></i> Default</button><button type="button" data-json-tab="file" data-class-index="${i}" aria-pressed="false"><i class="bi bi-cloud-arrow-up-fill" aria-hidden="true"></i> Upload</button><button type="button" data-json-tab="url" data-class-index="${i}" aria-pressed="false"><i class="bi bi-link-45deg" aria-hidden="true"></i> URL</button></div><div class="jsonSourcePane jsonDefaultPane" data-pane="default" data-class-index="${i}"><div class="smartBankSync"><span data-sync-status="${i}" role="status" aria-live="polite">${esc(bankStatusText(k))}</span><button type="button" data-sync-bank="${i}" class="w-full light rounded-xl transition-colors duration-200 hover:bg-blue-100 bg-blue-50 px-4 py-3 font-semibold text-blue-700">🔄 Refresh Bank Soal</button><small>${b?.syncedAt?'Terakhir diperbarui: '+esc(new Date(b.syncedAt).toLocaleString('id-ID')):'Sumber default: GitHub Pages'}</small></div></div><div class="jsonSourcePane" data-pane="file" data-class-index="${i}" hidden><label class="jsonFilePicker"><span class="jsonPickerTitle"><i class="bi bi-cloud-arrow-up-fill" aria-hidden="true"></i>Upload JSON</span><input class="jsonFileInput" type="file" accept=".json,application/json" data-upload="${i}" aria-label="Upload JSON ${k}"><span class="jsonChooseButton"><i class="bi bi-folder2-open" aria-hidden="true"></i> Pilih File JSON</span><span class="jsonChosenName" data-file-name="${i}">Belum ada file dipilih</span></label></div><div class="jsonSourcePane" data-pane="url" data-class-index="${i}" hidden><input class="jsonUrlInput" type="url" data-json-url="${i}" placeholder="https://contoh.com/soal.json" aria-label="URL JSON ${k}" value="${esc(b?.sourceUrl||defaultBankURL(k))}"><button type="button" class="jsonLoadBtn" data-load-url="${i}"><i class="bi bi-link-45deg" aria-hidden="true"></i> Muat JSON dari URL</button><p class="urlHint">Gunakan tautan langsung ke JSON publik yang mengizinkan akses CORS.</p></div><div class="jsonMessage" data-json-message="${i}" role="status" aria-live="polite"></div><div class="actions flex flex-wrap items-center gap-3"><button class="light rounded-xl transition-colors duration-200 hover:bg-blue-100 bg-blue-50 px-4 py-3 font-semibold text-blue-700" data-export="${i}" ${!b?'disabled':''}><i class="bi bi-download" aria-hidden="true"></i> Ekspor</button><button style="background:#fff0f3;color:#c84e72" data-delete="${i}" ${!b?'disabled':''}><i class="bi bi-trash-fill" aria-hidden="true"></i> Hapus</button></div></section>`}).join('')}</div></div></section>`}).join('')}</section>`;$('back').onclick=renderHome;document.querySelectorAll('[data-config-level]').forEach(btn=>btn.onclick=()=>{const level=btn.dataset.configLevel,body=$('config-'+level),isOpening=body.hidden;const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;document.querySelectorAll('[data-config-level]').forEach(other=>{if(other===btn)return;const panel=$('config-'+other.dataset.configLevel);panel.getAnimations?.().forEach(a=>a.cancel());panel.hidden=true;other.classList.remove('active');other.setAttribute('aria-expanded','false');const badge=other.querySelector('.levelStatus');if(badge)badge.textContent=badge.textContent.replace('⌄','›')});body.getAnimations?.().forEach(a=>a.cancel());activeConfigLevel=isOpening?level:'';btn.classList.toggle('active',isOpening);btn.setAttribute('aria-expanded',String(isOpening));const status=btn.querySelector('.levelStatus');if(status)status.textContent=status.textContent.replace(isOpening?'›':'⌄',isOpening?'⌄':'›');if(reduced||!body.animate){body.hidden=!isOpening;if(isOpening)btn.scrollIntoView({behavior:'auto',block:'start'});return}if(isOpening){body.hidden=false;const height=body.scrollHeight;body.animate([{height:'0px',opacity:0,transform:'translateY(-8px)'},{height:height+'px',opacity:1,transform:'translateY(0)'}],{duration:360,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=()=>{if(!body.hidden)body.style.height='';};setTimeout(()=>btn.scrollIntoView({behavior:'smooth',block:'start'}),100)}else{const height=body.getBoundingClientRect().height;body.animate([{height:height+'px',opacity:1},{height:'0px',opacity:0}],{duration:250,easing:'ease-in-out'}).onfinish=()=>{body.hidden=true;body.style.height=''}}});function validateBankJSON(raw){if(!raw||typeof raw!=='object'||!Array.isArray(raw.subjects)||!Array.isArray(raw.questions)||!raw.subjects.length||!raw.questions.length)throw Error('JSON harus memiliki subjects dan questions yang tidak kosong');if(raw.questions.some(q=>!q||typeof q.question!=='string'||!q.question.trim()))throw Error('Setiap soal wajib memiliki question');return raw}
 function commitBankJSON(idx,raw,filename,sourceUrl=''){validateBankJSON(raw);const k=keys[idx];if(!k)throw Error('Kelas tidak valid');if(db[k]&&!confirm('Ganti bank soal '+k+' yang sudah tersimpan?'))return false;db[k]={subjects:raw.subjects,questions:raw.questions,filename,sourceUrl};save();activeConfigLevel=k.split(' ')[0];renderConfig();return true}
 document.querySelectorAll('[data-json-tab]').forEach(btn=>btn.onclick=()=>{const idx=btn.dataset.classIndex,tab=btn.dataset.jsonTab;document.querySelectorAll('[data-json-tab]').forEach(b=>{if(b.dataset.classIndex!==idx)return;const active=b.dataset.jsonTab===tab;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});document.querySelectorAll('[data-pane]').forEach(p=>{if(p.dataset.classIndex===idx)p.hidden=p.dataset.pane!==tab})});document.querySelectorAll('[data-sync-bank]').forEach(btn=>btn.onclick=async()=>{const k=keys[Number(btn.dataset.syncBank)];btn.disabled=true;await autoLoadDefaultBank(k,true);btn.disabled=false});document.querySelectorAll('[data-load-url]').forEach(btn=>btn.onclick=async()=>{const idx=Number(btn.dataset.loadUrl);const field=document.querySelector(`[data-json-url="${idx}"]`),message=document.querySelector(`[data-json-message="${idx}"]`);if(!field||!message)return;let url;try{url=new URL(field.value.trim());if(!['https:','http:'].includes(url.protocol))throw Error('Gunakan URL HTTP atau HTTPS')}catch(e){message.textContent='Masukkan URL JSON HTTP/HTTPS yang valid.';return}btn.disabled=true;btn.textContent='⏳ Mengambil JSON...';message.textContent='';try{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);let response;try{response=await fetch(url.href,{mode:'cors',credentials:'omit',signal:controller.signal})}finally{clearTimeout(timer)}if(!response.ok)throw Error('HTTP '+response.status);const text=await response.text();if(text.length>10*1024*1024)throw Error('JSON melebihi 10 MB');const raw=validateBankJSON(JSON.parse(text));if(commitBankJSON(idx,raw,decodeURIComponent(url.pathname.split('/').pop()||'bank-soal.json'),url.href))notify('Bank soal '+keys[idx]+' berhasil dimuat.')}catch(e){message.textContent=e.name==='AbortError'?'Waktu pemuatan habis (15 detik).':e instanceof SyntaxError?'URL tidak mengembalikan JSON yang valid.':'Gagal memuat: '+e.message+'. Pastikan file publik dan akses CORS diizinkan.'}finally{btn.disabled=false;btn.textContent='🔗 Muat JSON dari URL'}});
 document.querySelectorAll('[data-upload]').forEach(input=>input.onchange=async e=>{const idx=Number(e.target.dataset.upload),file=e.target.files?.[0];if(!file)return;const fileLabel=document.querySelector('[data-file-name="'+idx+'"]');if(fileLabel)fileLabel.textContent=file.name;try{const raw=JSON.parse(await file.text());commitBankJSON(idx,raw,file.name)}catch(err){notify('Gagal upload: '+err.message);e.target.value=''}});document.querySelectorAll('[data-delete]').forEach(btn=>btn.addEventListener('click',()=>{const idx=Number(btn.dataset.delete),key=keys[idx],entry=db[key];if(!entry)return;showBankDialog('🗑 Hapus Bank Soal',`Hapus bank soal ${key} (${entry.questions.length} soal) dari browser ini? File asli di GitHub atau perangkat tidak akan dihapus.`,[{label:'Batal',kind:'cancel'},{label:'Ya, Hapus',kind:'danger',run:()=>{delete db[key];save();if(selectedSubject?.k===key)selectedSubject=null;activeConfigLevel=key.split(' ')[0];renderConfig()}}])}));document.querySelectorAll('[data-export]').forEach(btn=>btn.addEventListener('click',()=>{const idx=Number(btn.dataset.export),key=keys[idx],entry=db[key];if(!entry)return;const json=JSON.stringify({subjects:entry.subjects,questions:entry.questions},null,2),name=key.toLowerCase().replace(' ','-')+'-bank-soal.json';showBankExport(name,json)}))}
