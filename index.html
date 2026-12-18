@@ -4168,7 +4168,55 @@ body > .appFooter::before {margin-bottom:8px!important;}
 #app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundHelp .soundGuideIcon,
 #app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundTip .soundGuideIcon{color:var(--quiz-subject-primary,#2563eb)!important;flex:0 0 14px!important;font-size:12px!important}
 @media(max-width:640px){#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundHelp{grid-row:3!important}#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundTip{grid-row:4!important}}
-</style><style id="quiz-audio-help-tight-v143">#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio{row-gap:0!important;align-content:start!important}#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundHelp,#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundTip{min-height:0!important;line-height:1.2!important}#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundTip{margin-top:1px!important}</style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
+</style><style id="quiz-audio-help-tight-v143">#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio{row-gap:0!important;align-content:start!important}#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundHelp,#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundTip{min-height:0!important;line-height:1.2!important}#app .quizSubjectHeroLeft .quizSoundSection.quizCompactAudio > .soundTip{margin-top:1px!important}</style><style id="subject-glow-glass-v143">
+/* Glass applies only to question composition and metadata, not progress or CTA. */
+.subject.subjectV3 .subjectV3Type,
+.subject.subjectV3 .subjectV3Status,
+.subject.subjectV3 .subjectV3Total{
+ background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(255,255,255,.09) 55%,rgba(255,255,255,.15))!important;
+ border:1px solid rgba(255,255,255,.43)!important;
+ -webkit-backdrop-filter:blur(12px) saturate(145%)!important;
+ backdrop-filter:blur(12px) saturate(145%)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 12px rgba(0,0,0,.12),0 0 11px color-mix(in srgb,var(--v3-color,#c026d3) 42%,transparent)!important;
+ color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.36)!important;
+ transition:box-shadow .25s ease,transform .25s ease,background .25s ease;
+}
+.subject.subjectV3 .subjectV3Type{border-radius:12px!important}
+.subject.subjectV3 .subjectV3Status,
+.subject.subjectV3 .subjectV3Total{border-radius:999px!important}
+.subject.subjectV3 .subjectV3Status .bi{color:#fff!important}
+@media(hover:hover) and (pointer:fine){
+ .subject.subjectV3:hover .subjectV3Type,
+ .subject.subjectV3:hover .subjectV3Status,
+ .subject.subjectV3:hover .subjectV3Total{
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 5px 15px rgba(0,0,0,.13),0 0 17px color-mix(in srgb,var(--v3-color,#c026d3) 58%,transparent)!important;
+ }
+}
+@media(prefers-reduced-motion:reduce){.subject.subjectV3 .subjectV3Type,.subject.subjectV3 .subjectV3Status,.subject.subjectV3 .subjectV3Total{transition:none!important}}
+</style><style id="subject-glow-soft-animation-v143">
+/* Restrained, smooth theme-aware glow on subject glass panels. */
+@keyframes subjectGlassSoftPulseV143 {
+  0%,100% { box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 10px rgba(0,0,0,.10),0 0 7px color-mix(in srgb,var(--v3-color,#c026d3) 22%,transparent); }
+  50% { box-shadow:inset 0 1px 0 rgba(255,255,255,.43),0 4px 12px rgba(0,0,0,.11),0 0 12px color-mix(in srgb,var(--v3-color,#c026d3) 34%,transparent); }
+}
+.subject.subjectV3 .subjectV3Type,
+.subject.subjectV3 .subjectV3Status,
+.subject.subjectV3 .subjectV3Total {
+  animation:subjectGlassSoftPulseV143 4.8s ease-in-out infinite!important;
+  transition:background-color .35s ease,border-color .35s ease,transform .35s ease!important;
+  will-change:auto;
+}
+@media(hover:hover) and (pointer:fine){
+ .subject.subjectV3:hover .subjectV3Type,
+ .subject.subjectV3:hover .subjectV3Status,
+ .subject.subjectV3:hover .subjectV3Total{animation-play-state:paused!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .subject.subjectV3 .subjectV3Type,
+ .subject.subjectV3 .subjectV3Status,
+ .subject.subjectV3 .subjectV3Total{animation:none!important;transition:none!important}
+}
+</style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
 function bankStatusText(k){const state=bankSyncStatus[k];return state?({loading:'⏳ Memuat JSON...',success:'✅ Sinkronisasi berhasil',error:'⚠️ Gagal: '+(state.message||'periksa URL'),ready:'✅ Bank soal tersedia'})[state.state]||'':(db[k]?'✅ Tersimpan lokal':'○ Belum dimuat')}
