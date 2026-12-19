@@ -4712,7 +4712,7 @@ body > .appFooter::before {margin-bottom:8px!important;}
 #app .levelAccordionHead.levelIllustratedBanner::before{
  background-image:var(--accordion-art),linear-gradient(90deg,#fff 0%,var(--level-soft,#eff6ff) 54%,var(--level-accent,#2563eb) 100%)!important;
  background-size:auto 150%,100% 100%!important;
- background-position:calc(100% - 95px) 52%,center!important;
+ background-position:calc(100% - 150px) 52%,center!important;
  background-repeat:no-repeat!important;
 }
 #app .levelAccordionHead.levelIllustratedBanner::after{
@@ -4722,6 +4722,14 @@ body > .appFooter::before {margin-bottom:8px!important;}
  #app .levelAccordionHead.levelIllustratedBanner::before{background-size:auto 135%,100% 100%!important;background-position:calc(100% - 42px) center,center!important}
  #app .levelAccordionHead.levelIllustratedBanner::after{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.99) 32%,rgba(255,255,255,.83) 48%,rgba(255,255,255,.3) 68%,transparent 83%,color-mix(in srgb,var(--level-accent,#2563eb) 28%,transparent) 100%)!important}
 }
+</style><style id="config-backpack-no-overlap-v143">
+/* Exactly one backpack glyph is visible: official SVG or fallback, never both. */
+#app .levelAccordionHead[data-config-level="SD"] .levelBackpackFallback,
+#app .levelAccordionHead[data-config-level="SMP"] .levelBackpackFallback{display:none!important}
+#app .levelAccordionHead[data-config-level="SD"] .levelBackpackIcon[style*="display: none"] + .levelBackpackFallback,
+#app .levelAccordionHead[data-config-level="SMP"] .levelBackpackIcon[style*="display: none"] + .levelBackpackFallback{display:block!important}
+#app .levelAccordionHead[data-config-level="SD"] .levelBackpackWrap,
+#app .levelAccordionHead[data-config-level="SMP"] .levelBackpackWrap{overflow:hidden!important}
 </style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
