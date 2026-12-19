@@ -4525,6 +4525,26 @@ body > .appFooter::before {margin-bottom:8px!important;}
 #app .configGrid .configCard.configIllustratedCard .configClassMeta > .status.configJsonGlassBadge span{
   color:#fff!important;
 }
+</style><style id="explore-progressive-responsive-v143">
+/* Progressive 3 -> 2 -> 1 subject cards, with a flexible class selector. */
+#app .subjectExplore .accordionBody{display:grid!important;grid-template-columns:minmax(155px,175px) minmax(0,1fr)!important;gap:16px!important;align-items:start!important;min-width:0!important}
+#app .subjectExplore .accordionBody>.gradeNav{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:9px!important;min-width:0!important;width:100%!important;height:auto!important;padding:10px!important;overflow:visible!important}
+#app .subjectExplore .accordionBody>.gradeNav>button{width:100%!important;min-width:0!important;max-width:100%!important;min-height:40px!important;padding:9px 8px!important;white-space:nowrap!important}
+#app .subjectExplore .accordionBody>.subjects{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important;width:100%!important;min-width:0!important;align-items:start!important}
+#app .subjectExplore .accordionBody>.subjects>.subject{min-width:0!important;max-width:100%!important;width:100%!important;aspect-ratio:10/16!important}
+@media(max-width:1199px){
+ #app .subjectExplore .accordionBody{grid-template-columns:minmax(125px,150px) minmax(0,1fr)!important;gap:13px!important}
+ #app .subjectExplore .accordionBody>.subjects{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important}
+ #app .subjectExplore .accordionBody>.gradeNav{padding:8px!important;gap:7px!important}
+}
+@media(max-width:799px){
+ #app .subjectExplore .accordionBody{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;padding:12px!important}
+ #app .subjectExplore .accordionBody>.gradeNav{display:flex!important;grid-column:1!important;flex-direction:row!important;flex-wrap:nowrap!important;gap:8px!important;width:100%!important;max-width:100%!important;overflow-x:auto!important;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding:8px!important;scrollbar-width:thin}
+ #app .subjectExplore .accordionBody>.gradeNav>button{flex:0 0 auto!important;width:92px!important;min-width:92px!important;max-width:92px!important;min-height:42px!important;scroll-snap-align:start}
+ #app .subjectExplore .accordionBody>.subjects{grid-column:1!important;grid-template-columns:minmax(0,1fr)!important;justify-items:center!important;gap:14px!important}
+ #app .subjectExplore .accordionBody>.subjects>.subject{width:100%!important;max-width:min(100%,370px)!important;min-width:0!important;margin-inline:auto!important}
+}
+@media(max-width:440px){#app .subjectExplore .accordionBody{padding:10px!important}#app .subjectExplore .accordionBody>.subjects>.subject{max-width:min(100%,330px)!important}}
 </style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
