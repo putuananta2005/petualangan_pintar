@@ -5195,6 +5195,14 @@ body > .appFooter::before {margin-bottom:8px!important;}
 #app>.ppPersonalHero .heroText .ppPillXp i{color:#b8860b!important}
 #app>.ppPersonalHero .heroText .ppSmartPill:hover{filter:brightness(1.05);box-shadow:0 6px 16px rgba(31,91,154,.13),inset 0 1px rgba(255,255,255,.8)!important}
 @media(max-width:560px){#app>.ppPersonalHero .heroText .ppSmartPills{gap:7px!important}#app>.ppPersonalHero .heroText .ppSmartPills .ppSmartPill{font-size:12px!important;min-height:40px!important;padding:8px 12px!important;white-space:normal!important}}
+</style><style id="pp-badge-lock-theme-colors">
+#app .badgeAchievementPanel .achievementGrid>.achievementCard{--lock-color:#7c3aed;--lock-rgb:124,58,237}
+#app .badgeAchievementPanel .achievementGrid>.achievementCard:nth-child(2){--lock-color:#2563eb;--lock-rgb:37,99,235}
+#app .badgeAchievementPanel .achievementGrid>.achievementCard:nth-child(3){--lock-color:#16a34a;--lock-rgb:22,163,74}
+#app .badgeAchievementPanel .achievementGrid>.achievementCard:nth-child(4){--lock-color:#b45309;--lock-rgb:180,83,9}
+#app .badgeAchievementPanel .achievementGrid>.achievementCard .lock{color:var(--lock-color)!important;background:linear-gradient(120deg,rgba(var(--lock-rgb),.13),rgba(255,255,255,.76))!important;border:1px solid rgba(var(--lock-rgb),.32)!important;border-radius:999px!important;box-shadow:inset 0 1px rgba(255,255,255,.8)!important}
+#app .badgeAchievementPanel .achievementGrid>.achievementCard .lock i,#app .badgeAchievementPanel .achievementGrid>.achievementCard .lock .bi{color:var(--lock-color)!important}
+#app .badgeAchievementPanel .achievementGrid>.achievementCard .lock.unlocked{background:linear-gradient(120deg,rgba(var(--lock-rgb),.22),rgba(255,255,255,.7))!important}
 </style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
