@@ -5380,7 +5380,54 @@ body > .appFooter::before {margin-bottom:8px!important;}
 #app .quizLayout #nextQuestion{color:#fff!important}
 #app .subjectExplore .gradeNav>button.active,#app .configShell .primary{color:#fff!important}
 @media(prefers-contrast:more){#app{--glass-ink:#071a37;--glass-secondary:#173454;--glass-muted:#2c4563}#app .s3ReviewPage,#app .configShell,#app .quizLayout .quizQuestion,#app .dashboardStandalone{background-color:rgba(255,255,255,.96)!important}}
-</style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
+</style><style id="pp-empty-subject-crystal-v1">
+/* Compact crystal-glass empty state, scoped to the subject explorer. */
+#app .subjectEmpty{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:clamp(16px,3vw,34px)!important;min-height:218px!important;padding:18px 26px!important;background:linear-gradient(120deg,rgba(255,255,255,.48),rgba(207,234,255,.38))!important;border:2px dashed rgba(92,162,236,.43)!important;border-radius:20px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.85)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-sizing:border-box}
+#app .subjectEmpty .ppEmptyArtwork{display:block;width:clamp(125px,21vw,190px);height:clamp(125px,21vw,190px);object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 8px 12px rgba(58,98,157,.12))}
+#app .subjectEmpty .ppEmptyCopy{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0;max-width:420px;text-align:left}
+#app .subjectEmpty .ppEmptyCopy strong{font-size:clamp(17px,2vw,23px)!important;line-height:1.25;color:#102653!important;font-weight:800}
+#app .subjectEmpty .ppEmptyCopy p{margin:0!important;color:#28466b!important;font-size:14px!important;line-height:1.5}
+#app .subjectEmpty .ppEmptyConfig{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 17px;margin-top:7px;border-radius:14px;border:1px solid rgba(95,147,247,.6);background:linear-gradient(120deg,rgba(255,255,255,.75),rgba(209,228,255,.65));color:#153f7b!important;font-size:14px;font-weight:750;box-shadow:0 5px 14px rgba(42,96,177,.12),inset 0 1px rgba(255,255,255,.85);cursor:pointer;transition:transform .2s,box-shadow .2s}
+#app .subjectEmpty .ppEmptyConfig:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(42,96,177,.18)}
+#app .subjectEmpty .ppEmptyConfig:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+#app .subjectEmpty .ppEmptyConfig i{color:#7c3aed;font-size:17px}
+@media(max-width:640px){#app .subjectEmpty{flex-direction:column!important;text-align:center!important;gap:8px!important;padding:18px 12px!important;min-height:0!important}#app .subjectEmpty .ppEmptyArtwork{width:132px;height:132px}#app .subjectEmpty .ppEmptyCopy{align-items:center;text-align:center;gap:6px}#app .subjectEmpty .ppEmptyConfig{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){#app .subjectEmpty .ppEmptyConfig{transition:none}#app .subjectEmpty .ppEmptyConfig:hover{transform:none}}
+</style>
+<style id="pp-empty-subject-left-mockup">
+/* Mockup: illustration left, description and configuration button right. */
+#app .subjectEmpty{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:clamp(20px,4vw,42px)!important;min-height:240px!important;padding:20px 26px!important;text-align:left!important;background:linear-gradient(115deg,rgba(246,251,255,.62),rgba(207,234,255,.39))!important;border:2px dashed rgba(113,173,241,.5)!important;border-radius:20px!important}
+#app .subjectEmpty .ppEmptyArtwork{display:block!important;width:clamp(150px,19vw,190px)!important;height:clamp(150px,19vw,190px)!important;object-fit:contain!important;flex:0 0 auto!important;animation:ppEmptyGentleFloat 4s ease-in-out infinite;will-change:transform}
+#app .subjectEmpty .ppEmptyCopy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;gap:9px!important;max-width:430px!important}
+#app .subjectEmpty .ppEmptyCopy strong{font-size:clamp(18px,2.1vw,23px)!important;line-height:1.25!important;color:#102653!important}
+#app .subjectEmpty .ppEmptyCopy p{font-size:14px!important;color:#28466b!important}
+#app .subjectEmpty .ppEmptyConfig{margin-top:8px!important;min-height:44px!important}
+@keyframes ppEmptyGentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(max-width:640px){#app .subjectEmpty{flex-direction:column!important;gap:9px!important;min-height:0!important;padding:20px 12px!important;text-align:center!important}#app .subjectEmpty .ppEmptyArtwork{width:140px!important;height:140px!important}#app .subjectEmpty .ppEmptyCopy{align-items:center!important;text-align:center!important;gap:7px!important}}
+@media(prefers-reduced-motion:reduce){#app .subjectEmpty .ppEmptyArtwork{animation:none!important;will-change:auto!important}}
+</style>
+<style id="pp-empty-layout-specificity-fix">
+/* Match the original selector specificity that previously forced column layout. */
+@media (min-width:721px){
+#app .subjectExplore .ppExploreRow .subjectEmpty{display:grid!important;grid-template-columns:minmax(0,40%) minmax(0,60%)!important;flex-direction:unset!important;align-items:center!important;justify-items:center!important;gap:0!important;min-height:315px!important;padding:24px 28px!important;text-align:left!important}
+#app .subjectExplore .ppExploreRow .subjectEmpty>.ppEmptyArtwork{grid-column:1!important;grid-row:1!important;width:min(100%,310px)!important;height:270px!important;max-width:100%!important;justify-self:center!important;align-self:center!important;margin:0!important}
+#app .subjectExplore .ppExploreRow .subjectEmpty>.ppEmptyCopy{grid-column:2!important;grid-row:1!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;justify-self:stretch!important;width:100%!important;max-width:none!important;padding-left:clamp(10px,2vw,28px)!important;margin:0!important}
+#app .subjectExplore .ppExploreRow .subjectEmpty>.ppEmptyCopy>*{text-align:left!important}
+}
+@media (max-width:720px){
+#app .subjectExplore .ppExploreRow .subjectEmpty{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;gap:10px!important;padding:20px 12px!important}
+#app .subjectExplore .ppExploreRow .subjectEmpty>.ppEmptyArtwork{width:145px!important;height:145px!important;max-width:100%!important;margin:0 auto!important}
+#app .subjectExplore .ppExploreRow .subjectEmpty>.ppEmptyCopy{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;width:100%!important;padding:0!important}
+#app .subjectExplore .ppExploreRow .subjectEmpty>.ppEmptyCopy>*{text-align:center!important}
+}
+</style>
+<style id="pp-empty-mobile-full-width">
+@media(max-width:720px){
+#app .subjectExplore .ppExploreRow .subjectEmpty{width:100%!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;align-self:stretch!important;justify-self:stretch!important;margin:0!important;padding:20px 12px!important}
+#app .subjectExplore .ppExploreRow .subjectEmpty>.ppEmptyCopy{width:100%!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+}
+</style>
+</head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
 function bankStatusText(k){const state=bankSyncStatus[k];return state?({loading:'⏳ Memuat JSON...',success:'✅ Sinkronisasi berhasil',error:'⚠️ Gagal: '+(state.message||'periksa URL'),ready:'✅ Bank soal tersedia'})[state.state]||'':(db[k]?'✅ Tersimpan lokal':'○ Belum dimuat')}
@@ -5485,7 +5532,7 @@ function subjectArtV3(name){
  return {dark:entry?.dark||'',image:entry?.file?base+entry.file:'',dark:entry?.dark||'',color:entry?.color||SUBJECT_PALETTE_V3[(idx<0?26:idx)%SUBJECT_PALETTE_V3.length],icon:theme.icon||'book-fill'};
 }
 
-function subjectCards(k){const subs=subjects(k);if(!subs.length)return'<div class="subjectEmpty"><span class="emptyIcon"><i class="bi bi-journals" aria-hidden="true"></i></span><strong>Belum ada mata pelajaran</strong><p class="muted text-slate-500 text-sm">Unggah bank soal untuk kelas ini.</p><button type="button" class="ppEmptyConfig" onclick="document.getElementById(&quot;configBottom&quot;)?.click()"><i class="bi bi-gear-fill" aria-hidden="true"></i> Konfigurasi Bank Soal</button></div>';return subs.map((sub,i)=>{
+function subjectCards(k){const subs=subjects(k);if(!subs.length)return'<div class="subjectEmpty"><img class="ppEmptyArtwork" src="https://putuananta2005.github.io/petualangan_pintar/assets/img/no_content.webp" alt="Ilustrasi tas sekolah dan buku, belum ada mata pelajaran" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="ppEmptyCopy"><strong>Belum ada mata pelajaran</strong><p class="muted text-slate-500 text-sm">Unggah bank soal untuk kelas ini.</p><button type="button" class="ppEmptyConfig" onclick="document.getElementById(&quot;configBottom&quot;)?.click()"><i class="bi bi-gear-fill" aria-hidden="true"></i> Konfigurasi Bank Soal</button></div></div>';return subs.map((sub,i)=>{
  const qs=subjectQs(k,sub),done=completedCount(k,sub,qs),pct=qs.length?Math.round(done/qs.length*100):0,status=subjectLearningStatus(k,sub,done,qs.length),counts={};
  qs.forEach(q=>counts[q.type]=(counts[q.type]||0)+1);
  const art=subjectArtV3(sub.name),selected=selectedSubject?.k===k&&selectedSubject?.idx===i;
@@ -5591,4 +5638,24 @@ function init(){audit();const root=document.getElementById('app');if(root)new Mu
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();</script>
 <!-- Visual in this file was generated with Microsoft Copilot. -->
+<style id="pp-empty-left-desktop-final">
+@media(min-width:721px){
+#app .subjectEmpty{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;justify-content:flex-start!important;align-items:center!important;text-align:left!important;gap:clamp(24px,4vw,52px)!important;padding:24px clamp(24px,4vw,46px)!important;min-height:235px!important}
+#app .subjectEmpty .ppEmptyArtwork{display:block!important;position:static!important;margin:0!important;width:clamp(155px,20vw,210px)!important;height:190px!important;flex:0 0 clamp(155px,20vw,210px)!important;align-self:center!important}
+#app .subjectEmpty .ppEmptyCopy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;margin:0!important;flex:1 1 auto!important;max-width:none!important}
+#app .subjectEmpty .ppEmptyCopy>*{text-align:left!important}
+}
+@media(max-width:720px){#app .subjectEmpty{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;gap:10px!important;padding:20px 12px!important}#app .subjectEmpty .ppEmptyArtwork{width:140px!important;height:140px!important;flex:none!important;margin:0 auto!important}#app .subjectEmpty .ppEmptyCopy{align-items:center!important;text-align:center!important;max-width:100%!important}#app .subjectEmpty .ppEmptyCopy>*{text-align:center!important}}
+</style>
+<style id="pp-empty-mockup-precise-v2">
+@media(min-width:721px){
+#app .subjectEmpty{display:grid!important;grid-template-columns:minmax(200px,40%) minmax(0,1fr)!important;align-items:center!important;justify-items:center!important;column-gap:clamp(16px,3vw,38px)!important;min-height:315px!important;padding:24px clamp(22px,3vw,40px)!important}
+#app .subjectEmpty .ppEmptyArtwork{grid-column:1!important;width:min(100%,310px)!important;height:270px!important;max-width:none!important;object-fit:contain!important;justify-self:center!important;align-self:center!important;flex:none!important}
+#app .subjectEmpty .ppEmptyCopy{grid-column:2!important;width:100%!important;align-items:flex-start!important;text-align:left!important;justify-self:start!important;gap:12px!important}
+#app .subjectEmpty .ppEmptyCopy strong{font-size:clamp(19px,2.1vw,25px)!important}
+#app .subjectEmpty .ppEmptyCopy p{font-size:clamp(13px,1.2vw,16px)!important}
+#app .subjectEmpty .ppEmptyConfig{font-size:clamp(13px,1.3vw,16px)!important;min-height:46px!important;padding:10px 18px!important}
+}
+@media(max-width:720px){#app .subjectEmpty{display:flex!important;flex-direction:column!important;min-height:0!important}#app .subjectEmpty .ppEmptyArtwork{width:160px!important;height:150px!important;max-width:100%!important}#app .subjectEmpty .ppEmptyCopy{align-items:center!important;text-align:center!important}}
+</style>
 </body></html>
