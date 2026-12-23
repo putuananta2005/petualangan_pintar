@@ -5469,7 +5469,45 @@ html[data-pp-theme="dark"] #app :is(button,.btn):not([style*="background"]):not(
 html[data-pp-theme="dark"] #app :is(a):not([class*="badge"]){color:#a9d4ff}
 html[data-pp-theme="dark"] #app :is(a,button,select,input,textarea):focus-visible{outline:2px solid #93c5fd;outline-offset:3px}
 </style>
-</head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
+<style id="profile-camera-crystal-clear-v143">
+/* Camera-only photo panel, glass styling without modifying camera capture behavior. */
+#app .profileSetupCard .profileCamera,
+#app .profileCamera{
+  background:linear-gradient(145deg,rgba(255,255,255,.32),rgba(238,248,255,.14))!important;
+  border:1px solid rgba(255,255,255,.78)!important;
+  border-radius:24px!important;
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.85),0 10px 26px rgba(14,58,108,.12)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(145%)!important;
+  backdrop-filter:blur(16px) saturate(145%)!important;
+}
+#app .profileCamera h3{color:#12345b!important;font-weight:800!important}
+#app .profileCamera .profileCameraActions{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:9px!important}
+#app .profileCamera .profileCameraActions .profileCameraButton{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:43px!important;gap:7px!important;padding:9px 15px!important;
+  border:1px solid rgba(255,255,255,.83)!important;border-radius:13px!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(227,242,255,.30))!important;
+  -webkit-backdrop-filter:blur(12px) saturate(140%)!important;
+  backdrop-filter:blur(12px) saturate(140%)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.88),0 4px 12px rgba(25,73,131,.10)!important;
+  color:#1556a8!important;font-size:13px!important;font-weight:750!important;
+  transition:background .2s ease,box-shadow .2s ease,transform .2s ease!important;
+}
+#app .profileCamera .profileCameraActions .profileCameraButton[hidden]{display:none!important}
+#app .profileCamera .profileCameraActions .profileCameraButton:hover{
+  background:linear-gradient(135deg,rgba(255,255,255,.85),rgba(222,239,255,.48))!important;
+  box-shadow:inset 0 1px 0 white,0 7px 17px rgba(25,73,131,.17)!important;
+  transform:translateY(-1px)!important;
+}
+#app .profileCamera .profileCameraHint{
+  font-size:13px!important;line-height:1.5!important;font-weight:500!important;
+  color:#244b77!important;text-align:center!important;max-width:100%!important;
+  margin:12px auto 0!important;overflow-wrap:break-word!important;
+}
+#app .profileCamera .profilePortrait{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(max-width:480px){#app .profileCamera{padding:14px!important}#app .profileCamera .profileCameraActions .profileCameraButton{min-height:42px!important;padding:8px 12px!important}#app .profileCamera .profileCameraHint{font-size:13px!important}}
+@media(prefers-reduced-motion:reduce){#app .profileCamera .profileCameraActions .profileCameraButton{transition:none!important}}
+</style></head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
 function bankStatusText(k){const state=bankSyncStatus[k];return state?({loading:'⏳ Memuat JSON...',success:'✅ Sinkronisasi berhasil',error:'⚠️ Gagal: '+(state.message||'periksa URL'),ready:'✅ Bank soal tersedia'})[state.state]||'':(db[k]?'✅ Tersimpan lokal':'○ Belum dimuat')}
