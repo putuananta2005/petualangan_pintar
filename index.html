@@ -5610,6 +5610,10 @@ aside.quizSidebar.quizCrystalTransparent .participantBioRows,
 aside.quizSidebar.quizCrystalTransparent .participantBioRows * {color:inherit;}
 @media (prefers-reduced-transparency:reduce){aside.quizSidebar.quizCrystalTransparent{background:rgba(255,255,255,.82)!important;}}
 </style>
+<style id="quiz-header-smooth-gradient-v143">
+.quizStatusSection.quizSubjectHeroLeft.quizCompactPanel {background:linear-gradient(100deg,color-mix(in srgb,var(--quiz-subject-primary) 92%,white) 0%,color-mix(in srgb,var(--quiz-subject-primary) 83%,white) 15%,color-mix(in srgb,var(--quiz-subject-primary) 67%,white) 27%,color-mix(in srgb,var(--quiz-subject-primary) 45%,white) 39%,color-mix(in srgb,var(--quiz-subject-primary) 24%,white) 51%,color-mix(in srgb,var(--quiz-subject-primary) 10%,white) 65%,color-mix(in srgb,var(--quiz-subject-primary) 5%,white) 100%)!important;border:1px solid rgba(255,255,255,.76)!important}
+.quizStatusSection.quizSubjectHeroLeft .quizSubjectArtwork {mask-image:linear-gradient(to right,#000 0%,#000 18%,rgba(0,0,0,.8) 36%,rgba(0,0,0,.35) 56%,transparent 75%)!important;-webkit-mask-image:linear-gradient(to right,#000 0%,#000 18%,rgba(0,0,0,.8) 36%,rgba(0,0,0,.35) 56%,transparent 75%)!important}
+</style>
 </head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
