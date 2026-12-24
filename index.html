@@ -5728,6 +5728,55 @@ aside.quizSidebar.quizCrystalTransparent .participantBioRows * {color:inherit;}
  document.addEventListener('DOMContentLoaded',()=>{syncQuizSidebarTheme();new MutationObserver(schedule).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});});
 })();
 </script>
+<style id="quiz-sidebar-all-theme-colors-v143">
+/* Unified subject-color tokens copied from active quiz header by existing theme sync. */
+#app aside.quizSidebar {color:var(--quiz-subject-dark,#183153)!important;}
+#app aside.quizSidebar h3,#app aside.quizSidebar h4,
+#app aside.quizSidebar p,#app aside.quizSidebar span,
+#app aside.quizSidebar strong,#app aside.quizSidebar small,
+#app aside.quizSidebar .participantName,
+#app aside.quizSidebar .participantBioRows span,
+#app aside.quizSidebar .participantBioRows strong,
+#app aside.quizSidebar .quizInfo,#app aside.quizSidebar .sideType,
+#app aside.quizSidebar .sideType strong,
+#app aside.quizSidebar button,#app aside.quizSidebar button span {
+ color:var(--quiz-subject-dark,#183153)!important;
+}
+#app aside.quizSidebar i,#app aside.quizSidebar .bi,
+#app aside.quizSidebar svg:not(.participantAvatar svg),
+#app aside.quizSidebar .sideType .bi,
+#app aside.quizSidebar .quizInfo .bi {
+ color:var(--quiz-subject-primary,#2563eb)!important;
+}
+#app aside.quizSidebar button,
+#app aside.quizSidebar .sideType {
+ border-color:color-mix(in srgb,var(--quiz-subject-primary,#2563eb) 35%,white)!important;
+ background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(255,255,255,.12))!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.82),0 4px 12px rgba(0,0,0,.06)!important;
+}
+#app aside.quizSidebar button:hover,
+#app aside.quizSidebar .sideType:hover {
+ background:color-mix(in srgb,var(--quiz-subject-primary,#2563eb) 12%,rgba(255,255,255,.25))!important;
+ border-color:var(--quiz-subject-primary,#2563eb)!important;
+}
+#app aside.quizSidebar button:focus-visible {outline:2px solid var(--quiz-subject-primary,#2563eb)!important;outline-offset:2px;}
+#app aside.quizSidebar .participantAvatar img {color:initial!important;}
+</style>
+<style id="quiz-sidebar-all-text-theme-v143">
+/* All text, including nested labels, counters, status and button captions, inherits the active subject's dark theme color. */
+#app aside.quizSidebar,
+#app aside.quizSidebar :is(h1,h2,h3,h4,h5,h6,p,span,small,strong,b,em,label,div,dt,dd,li,a,button,output,time),
+#app aside.quizSidebar :is(button,a) :is(span,strong,small,b),
+#app aside.quizSidebar .participantName,
+#app aside.quizSidebar .sideType,
+#app aside.quizSidebar .quizInfo {
+  color: var(--quiz-subject-dark, #17365d) !important;
+  -webkit-text-fill-color: var(--quiz-subject-dark, #17365d) !important;
+}
+/* Icons remain in the subject's primary accent. */
+#app aside.quizSidebar :is(i.bi,svg) { color:var(--quiz-subject-primary,#2563eb) !important; -webkit-text-fill-color:currentColor !important; }
+#app aside.quizSidebar svg { fill:currentColor; }
+</style>
 </head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
