@@ -5681,6 +5681,53 @@ aside.quizSidebar.quizCrystalTransparent .participantBioRows * {color:inherit;}
 @media(max-width:650px){#app section.quizStatusSection.quizSubjectHeroLeft.quizCompactPanel .quizSubjectArtwork{border-radius:0 14px 14px 0!important;}}
 @media(prefers-reduced-motion:reduce){#app section.quizStatusSection.quizSubjectHeroLeft.quizCompactPanel button{transition:none!important;transform:none!important;}}
 </style>
+<style id="quiz-sidebar-themed-crystal-v143">
+#app aside.quizSidebar {
+ background: linear-gradient(135deg,rgba(255,255,255,.24),rgba(255,255,255,.12) 52%,rgba(255,255,255,.20)) !important;
+ background-color:rgba(255,255,255,.12)!important;
+ backdrop-filter:blur(14px) saturate(145%)!important;
+ -webkit-backdrop-filter:blur(14px) saturate(145%)!important;
+ border:1.5px solid rgba(255,255,255,.82)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(255,255,255,.18),0 12px 30px rgba(21,64,110,.12)!important;
+ color:var(--quiz-subject-dark,#183153)!important;
+}
+#app aside.quizSidebar h3,#app aside.quizSidebar h4,#app aside.quizSidebar .bi,
+#app aside.quizSidebar .participantName,#app aside.quizSidebar .participantBioRows strong,
+#app aside.quizSidebar .sideType strong {color:var(--quiz-subject-dark,#183153)!important;}
+#app aside.quizSidebar .participantBioRows>div,
+#app aside.quizSidebar .participantPhotoFrame,
+#app aside.quizSidebar .sideType,
+#app aside.quizSidebar .quizInfo,
+#app aside.quizSidebar #quit {
+ background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(255,255,255,.12))!important;
+ backdrop-filter:blur(14px) saturate(145%)!important;
+ -webkit-backdrop-filter:blur(14px) saturate(145%)!important;
+ border:1px solid rgba(255,255,255,.78)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 5px 14px rgba(0,0,0,.06)!important;
+}
+#app aside.quizSidebar .sideProgress>span,#app aside.quizSidebar .quizProgress>span {
+ background:linear-gradient(90deg,var(--quiz-subject-primary,#2563eb),color-mix(in srgb,var(--quiz-subject-primary,#2563eb) 55%,white))!important;
+}
+#app aside.quizSidebar #quit:hover,#app aside.quizSidebar .sideType:hover {background:rgba(255,255,255,.38)!important;}
+#app aside.quizSidebar .participantAvatar img {filter:none!important;opacity:1!important;}
+</style>
+<script id="quiz-sidebar-theme-sync-v143">
+(function(){
+ function syncQuizSidebarTheme(){
+  const header=document.querySelector('#app .quizStatusSection.quizSubjectHeroLeft');
+  const sidebar=document.querySelector('#app aside.quizSidebar');
+  if(!header||!sidebar)return;
+  const st=getComputedStyle(header);
+  ['--quiz-subject-primary','--quiz-subject-dark','--quiz-subject-soft'].forEach(k=>{
+   const value=st.getPropertyValue(k).trim();
+   if(value&&sidebar.style.getPropertyValue(k)!==value)sidebar.style.setProperty(k,value);
+  });
+ }
+ let scheduled=false;
+ function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;syncQuizSidebarTheme();});}
+ document.addEventListener('DOMContentLoaded',()=>{syncQuizSidebarTheme();new MutationObserver(schedule).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});});
+})();
+</script>
 </head><body><main class="wrap mx-auto! w-full max-w-[1160px]! px-4 sm:px-6"><div id="app"></div></main><footer class="appFooter" role="contentinfo"><div>Copyright Petualangan Pintar. Interactive Elearning Management Platform</div><div class="appVersion" aria-label="Versi aplikasi">Versi 14.3</div></footer><script>
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function defaultBankURL(k){const match=/^(SD|SMP|SMA) ([1-6])$/.exec(String(k||''));if(!match)return '';const level=match[1],local=Number(match[2]);if(level!=='SD'&&local>3)return '';const klass=local;return 'https://putuananta2005.github.io/petualangan_pintar/bank_soal/'+level.toLowerCase()+'/soal'+level.toLowerCase()+klass+'.json'}
 const defaultBankLoading=new Set(),defaultBankFailed=new Set(),bankSyncStatus={};
